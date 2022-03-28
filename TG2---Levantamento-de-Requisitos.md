@@ -1,43 +1,49 @@
-1- Criar perfil do candidato (RF)
+1- O sistema permite que o candidato crie seu perfil (RF)
 Esforço: baixo
 Relevância: alta
 Risco: baixo
 
-2- Criar perfil da empresa (RF)
+2- O sistema permite que a empresa crie seu perfil (RF)
 Esforço: baixo
 Relevância: alta
 Risco: baixo
 
-3- Checar perfil de candidato (RF)
-Depende: 1 - Criar perfil do candidato
+3- A empresa pode checar o perfil do candidato (RF)
+Depende: 1 - O sistema permite que o candidato crie seu perfil
 Esforço: baixo
 Relevância: alta
 Risco: baixo
 
-4- Checar perfil de empresa (RF)
-Depende: 2 - Criar perfil da empresa
+4- O cliente pode checar o perfil da empresa (RF)
+Depende: 2 - O sistema permite que a empresa crie seu perfil
 Esforço: baixo
 Relevância: alta
 Risco: baixo
 
-5- Design do site (RNF)
+5- A empresa pode contratar um candidato (RF)
+Depende: 1 - O sistema permite que o candidato crie seu perfil // 2 - O sistema permite que a empresa crie seu perfil
+Esforço: baixo
+Relevância: alta
+Risco: médio
+
+6- Design do site (RNF)
 Esforço: médio
 Relevância: média
 Risco: baixo
 
-6- Estabelecer servidor para o site (RF)
+7- Estabelecer servidor para o site (RF)
 Esforço: alto
 Relevância: alta
 Risco: alto
 
-7- Editar candidatos cadastrados nos site (RF)
-Depende: 1 - Criar perfil do candidato 
+8- Editar candidatos cadastrados nos site (RF)
+Depende: 1 - O sistema permite que o candidato crie seu perfil 
 Esforço: baixo
 Relevância: média
 Risco: baixo
 
-8- Editar empresas cadastradas no site (RF)
-Depende: 2 - Criar perfil da empresa
+9- Editar empresas cadastradas no site (RF)
+Depende: 2 - O sistema permite que a empresa crie seu perfil
 Esforço: baixo
 Relevância: média
 Risco: baixo/médio
