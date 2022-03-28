@@ -31,18 +31,18 @@ Esforço: médio <br />
 Relevância: média <br />
 Risco: baixo
 
-7- Estabelecer servidor para o site (RF) <br />
+7- Estabelecer servidor para o site (RNF) <br />
 Esforço: alto <br />
 Relevância: alta <br />
 Risco: alto
 
-8- Editar candidatos cadastrados nos site (RF) <br />
+8- O candidato pode editar seu perfil (RF) <br />
 Depende: 1 - O sistema permite que o candidato crie seu perfil <br />
 Esforço: baixo <br />
 Relevância: média <br />
 Risco: baixo
 
-9- Editar empresas cadastradas no site (RF) <br />
+9- A empresa pode edita seu perfil (RF) <br />
 Depende: 2 - O sistema permite que a empresa crie seu perfil <br />
 Esforço: baixo <br />
 Relevância: média <br />
