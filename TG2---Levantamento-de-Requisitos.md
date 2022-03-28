@@ -1,6 +1,6 @@
-1- O sistema permite que o candidato crie seu perfil (RF)
-Esforço: baixo
-Relevância: alta
+1- O sistema permite que o candidato crie seu perfil (RF) <br />
+Esforço: baixo <br />
+Relevância: alta <br />
 Risco: baixo
 
 2- O sistema permite que a empresa crie seu perfil (RF)
