@@ -1,6 +1,6 @@
 <h1 align="center"> Teste baseado em grafos</h1>
 
-![image](https://user-images.githubusercontent.com/64552061/169877516-52977219-66ef-47eb-9e57-dd885276751b.png) </br>
+![image](https://user-images.githubusercontent.com/64552061/169877761-84f35267-1f1f-4215-aafa-d8e4b3822ec0.png)</br>
 
 <h1 align="center"> Tabela de Decisão </h1>
 
